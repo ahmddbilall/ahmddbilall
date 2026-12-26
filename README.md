@@ -1,32 +1,28 @@
-<h1 align="center">Hi 👋, I'm Bilal Ahmad</h1>
-<h3 align="center">A passionate Computer Science student</h3>
+# Bilal Ahmad
 
+AI engineer and data scientist in Lahore, Pakistan. I fine-tune language models, build the pipelines around them and write the apps people use them in.
 
-- 🌱 **Data Science**
+I finished my Bachelor of Data Science at FAST-NUCES in 2026, and I now teach labs there in Data Structures and in Computer Organization and Assembly.
 
-- 🌟 Dedicated to continuous learning and enhancing my skills. 
+**[See my portfolio](https://ahmddbilall-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/ahmddbilall/) · [bilallahmdd.work@gmail.com](mailto:bilallahmdd.work@gmail.com)
 
-- 💬 Ask me about **anything related to CS or related to my degree**
+## Selected work
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ahmddbilall" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ahmddbilall" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ahmdbilal81" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahmdbilal81" height="30" width="40" /></a>
-<a href="https://fb.com/ahmddbilall" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ahmddbilall" height="30" width="40" /></a>
-<a href="https://instagram.com/ahmddbilall" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ahmddbilall" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ahmddbilall" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ahmddbilall" height="30" width="40" /></a>
-<a href="https://kaggle.com/ahmddbilall" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="ahmddbilall" height="30" width="40" /></a>
-</p>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Quantum](https://github.com/ahmddbilall/Quantum) | A news platform that summarises long articles, reads their sentiment and answers questions about them. I led a team of three. [Watch the demo](https://www.youtube.com/watch?v=nRBeuXrdpzQ) | Next.js, FastAPI, LangGraph, LLaMA 3.1 |
+| [Hate speech check for encrypted chat](https://github.com/ahmddbilall/HateSpeechDetectionInE2E) | A chat app that checks each Roman Urdu message on the sender's phone, before it is sent. [Watch the demo](https://www.youtube.com/watch?v=PoFvVmoNHhg) | Flutter, multilingual BERT, INT8 quantization |
+| [VerseWall](https://github.com/ahmddbilall/VerseWall) | A Windows app that puts Quran verses, hadith and duas on your wallpaper. [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9njnjj1dmpcl) | Electron, TypeScript |
+| [Daawa](https://github.com/ahmddbilall/Daawa) | A triage assistant for community health workers that runs on a laptop with no internet. [Read the write-up](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779032713782) | FastAPI, Gemma 4 |
+| [CivicLens](https://github.com/ahmddbilall/CivicLens) | Turns one photo of a sanitation problem into a complaint to the right authority, and tracks it. [See it on Devpost](https://devpost.com/software/civiclens-i1vzuh) | Next.js, AI agents |
 
-<h3 align="left">Languages and Tools:</h3>
+## Tools I use
 
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- **Languages:** Python, C++, SQL
+- **AI:** LangGraph, LangChain, RAG, MCP, TensorFlow, scikit-learn
+- **Apps:** FastAPI, Next.js, Flutter, Electron
+- **Data and cloud:** PostgreSQL, MongoDB, AWS, GCP, Docker
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmddbilall&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Elsewhere
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=ahmddbilall&theme=dark&hide_border=false)<br/>
-
-![](https://github-readme-stats.vercel.app/api?username=ahmddbilall&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-
-
-
+I am **ahmddbilall** on [Kaggle](https://www.kaggle.com/ahmddbilall), [LeetCode](https://leetcode.com/ahmddbilall), [X](https://twitter.com/ahmddbilall), [Instagram](https://www.instagram.com/ahmddbilall/) and [Facebook](https://www.facebook.com/ahmddbilall), and bilallahmdd on [Devpost](https://devpost.com/bilallahmdd).
